@@ -3,12 +3,12 @@ module github.com/NarsilWorks-Inc/sqtdhlite
 go 1.26.0
 
 require (
-	github.com/NarsilWorks-Inc/datahelperlite v0.1.34
+	github.com/NarsilWorks-Inc/datahelperlite v0.1.36
 	github.com/denisenkom/go-mssqldb v0.12.3
-	github.com/eaglebush/config v0.1.8
+	github.com/eaglebush/config v0.1.9
 	github.com/eaglebush/datainfo v0.1.2
-	github.com/shopspring/decimal v1.4.0
-	modernc.org/sqlite v1.59.0
+	github.com/shopspring/decimal v1.6.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
@@ -17,11 +17,11 @@ require (
 	github.com/golang-sql/sqlexp v0.1.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
-	github.com/ncruces/go-strftime v1.0.0 // indirect
+	github.com/ncruces/go-strftime v1.2.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	golang.org/x/crypto v0.40.0 // indirect
-	golang.org/x/sys v0.48.0 // indirect
-	modernc.org/libc v1.77.1 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	modernc.org/libc v1.83.0 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
-	modernc.org/memory v1.12.1 // indirect
+	modernc.org/memory v1.13.1 // indirect
 )

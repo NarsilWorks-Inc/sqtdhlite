@@ -70,7 +70,7 @@ func (h *Handle) Open(di *dn.DataInfo) error {
 // Ping tests the database connection
 func (h *Handle) Ping() error {
 	if h.db == nil {
-		return fmt.Errorf("ping: %s to use", dhl.ErrHandleNoHandle)
+		return fmt.Errorf("ping: %s to use", dhl.ErrHandleDBNotSet)
 	}
 	ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
 	defer cancel()
@@ -94,7 +94,7 @@ func (h *Handle) DI() *dn.DataInfo {
 // Close the database connection
 func (h *Handle) Close() error {
 	if h.db == nil {
-		return fmt.Errorf("ping: %s to close", dhl.ErrHandleNoHandle)
+		return fmt.Errorf("ping: %s to close", dhl.ErrHandleDBNotSet)
 	}
 	if h.err = h.db.Close(); h.err != nil {
 		return h.err
